@@ -6,4 +6,4 @@ package-lock.json
 # jetbrains
 .idea
 # vscode
-config.bat
+.vscode
